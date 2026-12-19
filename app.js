@@ -67,7 +67,7 @@
     return isFinite(v) ? v : fallback;
   }
   function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
-  function floor10(n) { return Math.floor(n / 10) * 10; }
+  function floor10(n) { return Math.floor((n + 1e-4) / 10) * 10; }
   function round0(n) { return Math.round(n); }
   function fmtNum(n) {
     var v = Math.round(n);
@@ -939,7 +939,7 @@
     rows.push(row(t('bHourlyHolidayHours'), (Math.round(holidayHours * 100) / 100) + 'h'));
     rows.push(row(t('bHourlyPaidHours'), monthlyPaidHours + 'h'));
     rows.push(row(t('hourlyWageLabel'), fmtWon(wage)));
-    rows.push(row(t('bHourlyDaily'), fmtWon(dailyWage)));
+    rows.push(row(tpl('bHourlyDaily', { h: (Math.round(hoursDay * 10) / 10) }), fmtWon(dailyWage)));
     rows.push(row(t('bHourlyWeeklyGross'), fmtWon(weeklyWage)));
     rows.push(row(t('bHourlyHolidayWeek'), fmtWon(holidayWeek)));
     rows.push(row(t('bHourlyHolidayMonth'), fmtWon(monthlyHoliday)));
@@ -1202,7 +1202,7 @@
 
     $('savings-principal').textContent = fmtWon(principalTotal);
     $('savings-interest-gross').textContent = fmtWon(interestGross);
-    $('savings-tax-amount').textContent = '-' + fmtWon(taxAmt);
+    $('savings-tax-amount').textContent = taxAmt > 0 ? ('-' + fmtWon(taxAmt)) : fmtWon(0);
     $('savings-tax-sub').textContent = tpl('svTaxSub', { r: taxShort });
     $('savings-interest-net').textContent = fmtWon(netInterest);
     $('savings-yield-sub').textContent = tpl('svYieldSub', { y: pctStr(annualized, 2) });
@@ -1212,7 +1212,7 @@
     rows.push(row(t('bSvRate'), tpl('svRateDesc', { r: rate, it: t(itKey) })));
     rows.push(row(t('bSvPrincipal'), fmtWon(principalTotal)));
     rows.push(row(t('bSvInterestGross'), fmtWon(interestGross)));
-    rows.push(row(tpl('bSvTax', { r: taxShort }), '-' + fmtWon(taxAmt), { negative: true }));
+    rows.push(row(tpl('bSvTax', { r: taxShort }), taxAmt > 0 ? ('-' + fmtWon(taxAmt)) : fmtWon(0), { negative: taxAmt > 0 }));
     rows.push(row(t('bSvInterestNet'), fmtWon(netInterest)));
     rows.push(row(t('bSvMaturity'), fmtWon(maturity), { total: true }));
     rows.push(row(t('bSvYield'), pctStr(annualized, 2)));
