@@ -1,0 +1,20 @@
+{
+  "name": "Pay & Loan Lab — 연봉 실수령액 · 시급 · 대출이자 · 적금 복리 계산기",
+  "short_name": "Pay & Loan Lab",
+  "description": "2026년 기준 4대보험 요율과 최저임금으로 연봉·월급 실수령액, 시급·주휴수당, 대출 상환 방식 비교, 적금·예금 세후 수익을 계산하는 무료 웹앱. 오프라인에서도 동작합니다.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "ko",
+  "dir": "ltr",
+  "theme_color": "#0f766e",
+  "background_color": "#f3faf8",
+  "categories": ["finance", "utilities", "productivity"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

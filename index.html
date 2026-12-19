@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DNGVSZ3SN9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DNGVSZ3SN9');
+  </script>
+  <meta name="google-site-verification" content="7sjiQkniqBEq8O-aoL6-lUir7AMXsJ01keIUMbL_LYg">
+  <title>Pay &amp; Loan Lab — 연봉 실수령액 · 시급 · 대출이자 · 적금 복리 계산기 (2026)</title>
+  <meta name="description" content="2026년 기준 4대보험 요율과 최저임금으로 연봉·월급 실수령액, 시급·주휴수당, 대출 상환 방식 3가지 비교(원리금균등·원금균등·만기일시), 적금·예금 복리 수익을 한 화면에서 계산합니다. 모든 계산은 브라우저 안에서 이루어지며 입력한 값은 전송되지 않습니다.">
+  <meta name="robots" content="index,follow">
+  <meta name="keywords" content="연봉 실수령액 계산기, 월급 실수령액 2026, 4대보험 계산기, 국민연금 4.75%, 건강보험 7.19%, 시급 계산기, 주휴수당 계산기, 2026 최저임금 10320, 대출이자 계산기, 원리금균등, 원금균등, 만기일시상환, 적금 계산기, 예금 이자 계산기, 월복리, 이자소득세 15.4%, Pay &amp; Loan Lab">
+  <link rel="canonical" href="https://come0100-jpg.github.io/pay-loan-lab/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pay &amp; Loan Lab">
+  <meta property="og:title" content="Pay &amp; Loan Lab — 연봉 실수령액 · 시급 · 대출이자 · 적금 복리 계산기 (2026)">
+  <meta property="og:description" content="2026년 4대보험 요율·최저임금 10,320원 기준으로 실수령액, 시급·주휴수당, 대출 3가지 상환 방식, 적금·예금 세후 만기액을 계산합니다.">
+  <meta property="og:url" content="https://come0100-jpg.github.io/pay-loan-lab/">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23ffffff' font-family='Arial, sans-serif' font-weight='700'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Pay &amp; Loan Lab">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="style.css?v=20261219a">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Pay & Loan Lab — 연봉 실수령액 · 시급 · 대출이자 · 적금 복리 계산기",
+    "url": "https://come0100-jpg.github.io/pay-loan-lab/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "inLanguage": ["ko", "en"],
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "featureList": [
+      "2026년 4대보험 요율(국민연금 4.75%, 건강보험 7.19%의 50%, 장기요양 13.14%, 고용보험 0.9%) 기준 연봉·월급 실수령액 계산",
+      "2026년 최저임금 10,320원 기준 시급·주휴수당·일급·주급·월급·연봉 환산 및 최저임금 미달 알림",
+      "원리금균등·원금균등·만기일시상환 3가지 대출 상환 방식 비교와 회차별 상환 스케줄",
+      "적금·예금 단리/월복리, 과세 구분(일반 15.4%·세금우대 9.5%·비과세)별 만기 실수령액 계산",
+      "결과 복사·인쇄, 설치형 오프라인 웹앱(PWA), 한국어·영어 전환, 다크 모드"
+    ],
+    "description": "2026년 기준으로 연봉 실수령액, 시급·주휴수당, 대출 상환 방식 비교, 적금·예금 세후 수익을 계산하는 무료 도구입니다. 모든 계산은 브라우저 안에서 이루어집니다.",
+    "publisher": { "@type": "Organization", "name": "Everyday Smart Living", "url": "https://everydaysmartliving-tips.blogspot.com" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipLink">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="top" aria-label="Pay &amp; Loan Lab">
+        <span class="brand-mark" aria-hidden="true">₩</span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand">Pay &amp; Loan Lab</span>
+          <span class="brand-tag" data-i18n="brandTag">연봉·시급·대출·적금 계산기 · 2026 기준</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language">
+          <span id="lang-label">EN</span>
+        </button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <span class="theme-label" id="theme-label" data-i18n="themeDark">다크</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="hero-kicker" data-i18n="heroKicker">2026년 기준 · 요율 확인일 2026-12-19</p>
+        <h1 class="hero-title" data-i18n="heroTitle">월급 실수령액부터 대출 이자, 적금 만기까지 한 번에</h1>
+        <p class="hero-sub" data-i18n="heroSub">2026년 4대보험 요율(국민연금 4.75% · 건강보험 7.19%의 50%)과 최저임금 10,320원을 반영해 연봉 실수령액, 시급·주휴수당, 대출 3가지 상환 방식, 적금·예금 만기 수령액을 계산합니다.</p>
+        <ul class="hero-chips">
+          <li data-i18n="heroChip1">연봉 실수령액</li>
+          <li data-i18n="heroChip2">시급·주휴수당</li>
+          <li data-i18n="heroChip3">대출 상환 비교</li>
+          <li data-i18n="heroChip4">적금·복리</li>
+        </ul>
+        <p class="hero-notice"><span class="notice-mark" aria-hidden="true">i</span><span data-i18n="heroNotice">모의 계산 참고용입니다. 실제 공제·세액은 회사의 원천징수 비율, 국세청 근로소득 간이세액표, 연말정산, 금융기관 약정 조건에 따라 달라집니다.</span></p>
+      </div>
+    </section>
+
+    <nav class="tab-nav-wrap" aria-label="계산기 탭">
+      <div class="container">
+        <div class="tab-nav" role="tablist" aria-label="계산기 선택">
+          <button class="tab-btn active" type="button" role="tab" id="tab-btn-salary" aria-controls="panel-salary" aria-selected="true" data-tab="salary">
+            <span class="tab-no">01</span>
+            <span class="tab-text"><span class="tab-name" data-i18n="tabSalary">연봉·월급 실수령액</span><span class="tab-sub" data-i18n="tabSalarySub">2026 4대보험</span></span>
+          </button>
+          <button class="tab-btn" type="button" role="tab" id="tab-btn-hourly" aria-controls="panel-hourly" aria-selected="false" tabindex="-1" data-tab="hourly">
+            <span class="tab-no">02</span>
+            <span class="tab-text"><span class="tab-name" data-i18n="tabHourly">시급·주휴수당</span><span class="tab-sub" data-i18n="tabHourlySub">최저시급 10,320원</span></span>
+          </button>
+          <button class="tab-btn" type="button" role="tab" id="tab-btn-loan" aria-controls="panel-loan" aria-selected="false" tabindex="-1" data-tab="loan">
+            <span class="tab-no">03</span>
+            <span class="tab-text"><span class="tab-name" data-i18n="tabLoan">대출이자·상환 비교</span><span class="tab-sub" data-i18n="tabLoanSub">3가지 상환 방식</span></span>
+          </button>
+          <button class="tab-btn" type="button" role="tab" id="tab-btn-savings" aria-controls="panel-savings" aria-selected="false" tabindex="-1" data-tab="savings">
+            <span class="tab-no">04</span>
+            <span class="tab-text"><span class="tab-name" data-i18n="tabSavings">적금·예금·복리</span><span class="tab-sub" data-i18n="tabSavingsSub">단리·월복리·세후</span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===================== 01 SALARY ===================== -->
+    <section class="tab-panel active" id="panel-salary" data-panel="salary" role="tabpanel" aria-labelledby="tab-btn-salary">
+      <div class="container">
+        <div class="panel-head">
+          <h2 class="panel-title" data-i18n="salaryTitle">연봉·월급 실수령액 계산기</h2>
+          <p class="panel-lead" data-i18n="salaryLead">연봉 또는 월급을 넣으면 2026년 근로자 부담 4대보험료와 근로소득세·지방소득세를 빼고 매달 통장에 들어오는 실수령액을 알려드립니다.</p>
+        </div>
+        <div class="panel-grid">
+          <div class="card">
+            <h3 class="card-title"><span class="step-dot">1</span><span data-i18n="salaryInputTitle">급여 정보 입력</span></h3>
+            <form id="salary-form" autocomplete="off" novalidate>
+              <fieldset class="field">
+                <legend class="field-label" data-i18n="salaryModeLabel">입력 기준</legend>
+                <div class="seg">
+                  <label><input type="radio" name="salary-mode" value="annual" checked><span data-i18n="salaryModeAnnual">연봉</span></label>
+                  <label><input type="radio" name="salary-mode" value="monthly"><span data-i18n="salaryModeMonthly">월급</span></label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label class="field-label" for="salary-amount" id="salary-amount-label" data-i18n="salaryAmountLabel">연봉 (세전)</label>
+                <input type="number" id="salary-amount" inputmode="numeric" min="0" step="100000" value="50000000" aria-describedby="salary-amount-hint">
+                <span class="field-hint" id="salary-amount-hint" data-i18n="salaryAmountHint">원 단위로 입력하세요. 예: 50,000,000</span>
+              </div>
+              <div class="preset-row" aria-label="빠른 프리셋">
+                <button type="button" class="preset-btn" data-preset-salary="36000000" data-preset-label="3600">3,600만</button>
+                <button type="button" class="preset-btn" data-preset-salary="50000000" data-preset-label="5000">5,000만</button>
+                <button type="button" class="preset-btn" data-preset-salary="70000000" data-preset-label="7000">7,000만</button>
+                <button type="button" class="preset-btn" data-preset-salary="100000000" data-preset-label="10000">1억</button>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field-label" for="salary-nontax" data-i18n="salaryNonTaxLabel">비과세액 (월)</label>
+                  <input type="number" id="salary-nontax" inputmode="numeric" min="0" step="10000" value="200000">
+                </div>
+                <div class="field">
+                  <label class="field-label" for="salary-dependents" data-i18n="salaryDependentsLabel">부양가족 수 (본인 포함)</label>
+                  <input type="number" id="salary-dependents" inputmode="numeric" min="1" max="11" step="1" value="1">
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field-label" for="salary-children" data-i18n="salaryChildrenLabel">8~20세 자녀 수</label>
+                  <input type="number" id="salary-children" inputmode="numeric" min="0" max="10" step="1" value="0">
+                </div>
+                <fieldset class="field">
+                  <legend class="field-label" data-i18n="salarySeveranceLabel">퇴직금</legend>
+                  <div class="seg">
+                    <label><input type="radio" name="severance" value="separate" checked><span data-i18n="salarySeveranceSeparate">별도</span></label>
+                    <label><input type="radio" name="severance" value="included"><span data-i18n="salarySeveranceIncluded">포함</span></label>
+                  </div>
+                </fieldset>
+              </div>
+              <div class="field only-en">
+                <label class="field-label" for="usd-rate">USD reference rate (KRW per $1)</label>
+                <input type="number" id="usd-rate" inputmode="decimal" min="1" step="10" value="1450">
+                <span class="field-hint">KRW results are shown alongside an approximate USD conversion for reference only. Korean tax and insurance rules apply.</span>
+              </div>
+            </form>
+            <p class="card-sub" data-i18n="salaryFormSub">비과세액(식대 등)은 과세 대상 급여에서 빠지고, 그 금액을 기준으로 4대보험료와 소득세를 계산합니다.</p>
+          </div>
+
+          <div class="card result-card" aria-live="polite">
+            <div class="result-head">
+              <span class="result-badge" data-i18n="resultBadge">계산 결과</span>
+              <h3 class="result-title" data-i18n="salaryResultTitle">월 실수령액</h3>
+            </div>
+            <div class="result-total">
+              <span class="result-total-label" data-i18n="salaryNetMonthlyLabel">매달 통장에 들어오는 금액 (세후)</span>
+              <strong class="result-total-value" id="salary-net-monthly">—</strong>
+              <span class="result-status" id="salary-status"></span>
+            </div>
+            <div class="metric-grid">
+              <div class="metric"><span class="metric-label" data-i18n="salaryGrossMonthly">월 급여 (세전)</span><span class="metric-value" id="salary-gross-monthly">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="salaryTaxableMonthly">과세 대상 월 급여</span><span class="metric-value" id="salary-taxable-monthly">—</span><span class="metric-sub" id="salary-taxable-sub"></span></div>
+              <div class="metric"><span class="metric-label" data-i18n="salaryInsTotal">4대보험 합계</span><span class="metric-value" id="salary-ins-total">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="salaryTaxTotal">소득세 + 지방소득세</span><span class="metric-value" id="salary-tax-total">—</span></div>
+            </div>
+            <div class="callout only-en" id="salary-usd"></div>
+            <div class="breakdown" id="salary-breakdown"></div>
+            <div class="result-actions">
+              <button type="button" class="btn btn-primary copy-btn" data-tab="salary" data-i18n="copyBtn">결과 복사</button>
+              <button type="button" class="btn print-btn" data-tab="salary" data-i18n="printBtn">인쇄하기</button>
+            </div>
+            <p class="result-note" data-i18n="salaryNote">2026년 근로자 부담 요율(국민연금 4.75%, 건강보험 3.595%, 장기요양 건강보험료×13.14%, 고용보험 0.9%)과 2026년 근로소득 간이세액표 산식을 재현한 간이세액 근사치입니다. 실제 세액은 회사 원천징수 비율(80·100·120%)과 연말정산 결과에 따라 달라집니다.</p>
+          </div>
+        </div>
+
+        <div class="facts-grid">
+          <div class="fact"><span class="fact-no">01</span><p data-i18n="salaryFact1">국민연금은 기준소득월액 410,000~6,590,000원 범위로 상·하한이 적용되고, 월 보험료는 10원 미만 절사합니다.</p></div>
+          <div class="fact"><span class="fact-no">02</span><p data-i18n="salaryFact2">건강보험료는 보수월액의 3.595%(총 7.19%의 절반), 장기요양보험료는 건강보험료 × (0.9448 ÷ 7.19)입니다. 건강보험료 하한은 10,080원입니다.</p></div>
+          <div class="fact"><span class="fact-no">03</span><p data-i18n="salaryFact3">식대 등 월 200,000원까지의 비과세액은 과세 대상 급여에서 빠져 4대보험료와 소득세가 줄어듭니다.</p></div>
+          <div class="fact"><span class="fact-no">04</span><p data-i18n="salaryFact4">퇴직금 '포함'을 고르면 연간 총액을 13으로 나눈 금액을 월 급여로 보고, 퇴직금 1개월분은 별도 적립으로 안내합니다.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 02 HOURLY ===================== -->
+    <section class="tab-panel" id="panel-hourly" data-panel="hourly" role="tabpanel" aria-labelledby="tab-btn-hourly" hidden>
+      <div class="container">
+        <div class="panel-head">
+          <h2 class="panel-title" data-i18n="hourlyTitle">시급 · 주휴수당 · 알바 급여 계산기</h2>
+          <p class="panel-lead" data-i18n="hourlyLead">2026년 최저시급 10,320원(월 209시간 기준 2,156,880원)을 기본으로 시급·근무시간·세금 처리를 넣으면 주휴수당을 포함한 일급·주급·월급·연봉을 계산합니다.</p>
+        </div>
+        <div class="panel-grid">
+          <div class="card">
+            <h3 class="card-title"><span class="step-dot">1</span><span data-i18n="hourlyInputTitle">근무 조건 입력</span></h3>
+            <form id="hourly-form" autocomplete="off" novalidate>
+              <div class="field">
+                <label class="field-label" for="hourly-wage" data-i18n="hourlyWageLabel">시급 (원)</label>
+                <input type="number" id="hourly-wage" inputmode="numeric" min="0" step="10" value="10320">
+                <span class="field-hint" data-i18n="hourlyWageHint">2026년 법정 최저시급은 10,320원입니다.</span>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field-label" for="hourly-hours" data-i18n="hourlyHoursLabel">1일 근무시간</label>
+                  <input type="number" id="hourly-hours" inputmode="decimal" min="0" max="24" step="0.5" value="8">
+                </div>
+                <div class="field">
+                  <label class="field-label" for="hourly-days" data-i18n="hourlyDaysLabel">주 근무일수</label>
+                  <input type="number" id="hourly-days" inputmode="decimal" min="0" max="7" step="1" value="5">
+                </div>
+              </div>
+              <label class="check-row"><input type="checkbox" id="hourly-probation"><span data-i18n="hourlyProbationLabel">수습기간 3개월 10% 감액 적용 (1년 이상 계약, 최저임금의 90% 이상만 가능)</span></label>
+              <div class="field">
+                <label class="field-label" for="hourly-tax" data-i18n="hourlyTaxLabel">세금 적용</label>
+                <select id="hourly-tax">
+                  <option value="none" data-i18n="hourlyTaxNone">없음 (세전)</option>
+                  <option value="freelance" data-i18n="hourlyTaxFreelance">3.3% 프리랜서 (사업소득세 3% + 지방 0.3%)</option>
+                  <option value="insurance" data-i18n="hourlyTaxInsurance">4대보험 9.72% 약식 (소득세 제외)</option>
+                </select>
+                <span class="field-hint" data-i18n="hourlyTaxHint">4대보험 9.72%는 국민연금 4.75% + 건강보험 3.595% + 장기요양 0.4724% + 고용보험 0.9%를 합친 근로자 부담 약식 요율입니다.</span>
+              </div>
+            </form>
+          </div>
+
+          <div class="card result-card" aria-live="polite">
+            <div class="result-head">
+              <span class="result-badge" data-i18n="resultBadge">계산 결과</span>
+              <h3 class="result-title" data-i18n="hourlyResultTitle">월 급여 (주휴수당 포함)</h3>
+            </div>
+            <div class="result-total">
+              <span class="result-total-label" data-i18n="hourlyNetLabel">월 세후 급여 (선택한 세금 적용 후)</span>
+              <strong class="result-total-value" id="hourly-net-monthly">—</strong>
+              <span class="result-status" id="hourly-status"></span>
+            </div>
+            <div id="hourly-minwage-alert"></div>
+            <div class="metric-grid">
+              <div class="metric"><span class="metric-label" data-i18n="hourlyDailyLabel">일급 (시급 × 1일 시간)</span><span class="metric-value" id="hourly-daily">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="hourlyWeeklyLabel">주급 (주휴수당 포함)</span><span class="metric-value" id="hourly-weekly">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="hourlyMonthlyLabel">월급 (세전)</span><span class="metric-value" id="hourly-monthly">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="hourlyAnnualLabel">연봉 환산 (세전)</span><span class="metric-value" id="hourly-annual">—</span></div>
+            </div>
+            <div class="highlight-box">
+              <div class="highlight-row"><span class="highlight-label" data-i18n="hourlyHolidayWeekLabel">주휴수당 (주당)</span><span class="highlight-value" id="hourly-holiday-week">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="hourlyHolidayMonthLabel">주휴수당 (월 환산)</span><span class="highlight-value" id="hourly-holiday-month">—</span></div>
+              <div class="highlight-row highlight-row-big"><span class="highlight-label" data-i18n="hourlyProbationLabelShort">수습기간(3개월) 월급 · 감액 후</span><span class="highlight-value" id="hourly-probation-monthly">—</span></div>
+              <p class="highlight-sub" id="hourly-holiday-sub"></p>
+            </div>
+            <div class="breakdown" id="hourly-breakdown"></div>
+            <div class="result-actions">
+              <button type="button" class="btn btn-primary copy-btn" data-tab="hourly" data-i18n="copyBtn">결과 복사</button>
+              <button type="button" class="btn print-btn" data-tab="hourly" data-i18n="printBtn">인쇄하기</button>
+            </div>
+            <p class="result-note" data-i18n="hourlyNote">주휴수당은 4주 평균 1주 소정근로시간이 15시간 이상일 때 (주 소정근로시간 ÷ 40) × 8시간 × 시급(주 40시간 상한)으로 계산합니다. 실제 급여는 회사의 급여 체계, 가산수당, 원천징수에 따라 달라질 수 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="facts-grid">
+          <div class="fact"><span class="fact-no">01</span><p data-i18n="hourlyFact1">2026년 법정 최저시급은 10,320원, 월 환산액은 2,156,880원(주 40시간·월 209시간 기준)입니다.</p></div>
+          <div class="fact"><span class="fact-no">02</span><p data-i18n="hourlyFact2">1주 소정근로시간이 15시간 이상이고 소정근로일을 개근하면 주휴수당이 발생합니다.</p></div>
+          <div class="fact"><span class="fact-no">03</span><p data-i18n="hourlyFact3">1년 이상 근로계약을 맺은 수습 근로자는 수습 시작 후 3개월 이내에 한해 최저임금의 90%(9,288원)까지 감액할 수 있습니다.</p></div>
+          <div class="fact"><span class="fact-no">04</span><p data-i18n="hourlyFact4">2026년 4대보험 근로자 부담은 국민연금 4.75% + 건강보험 3.595% + 장기요양 0.4724% + 고용보험 0.9% ≈ 9.72%입니다.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 03 LOAN ===================== -->
+    <section class="tab-panel" id="panel-loan" data-panel="loan" role="tabpanel" aria-labelledby="tab-btn-loan" hidden>
+      <div class="container">
+        <div class="panel-head">
+          <h2 class="panel-title" data-i18n="loanTitle">대출이자 · 상환 방식 비교 계산기</h2>
+          <p class="panel-lead" data-i18n="loanLead">대출 원금·연 금리·기간·거치기간을 넣으면 원리금균등, 원금균등, 만기일시상환 3가지 방식의 첫 달 납입액·월 평균 납입액·총 이자액·총 상환액을 한 표에서 나란히 비교합니다.</p>
+        </div>
+        <div class="panel-grid">
+          <div class="card">
+            <h3 class="card-title"><span class="step-dot">1</span><span data-i18n="loanInputTitle">대출 조건 입력</span></h3>
+            <form id="loan-form" autocomplete="off" novalidate>
+              <div class="field">
+                <label class="field-label" for="loan-principal" data-i18n="loanPrincipalLabel">대출 원금 (원)</label>
+                <input type="number" id="loan-principal" inputmode="numeric" min="0" step="1000000" value="30000000">
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field-label" for="loan-rate" data-i18n="loanRateLabel">연 금리 (%)</label>
+                  <input type="number" id="loan-rate" inputmode="decimal" min="0" max="100" step="0.01" value="4.5">
+                </div>
+                <div class="field">
+                  <label class="field-label" for="loan-term" data-i18n="loanTermLabel">대출 기간</label>
+                  <div class="term-row">
+                    <input type="number" id="loan-term" inputmode="numeric" min="1" step="1" value="36">
+                    <select id="loan-unit" aria-label="기간 단위">
+                      <option value="months" data-i18n="loanUnitMonths">개월</option>
+                      <option value="years" data-i18n="loanUnitYears">년</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field-label" for="loan-grace" data-i18n="loanGraceLabel">거치기간 (개월)</label>
+                <input type="number" id="loan-grace" inputmode="numeric" min="0" step="1" value="0">
+                <span class="field-hint" data-i18n="loanGraceHint">거치기간에는 원금을 갚지 않고 이자만 납부합니다. (예: 24개월 거치 후 36개월 분할)</span>
+              </div>
+            </form>
+            <p class="card-sub" data-i18n="loanFormSub">원리금균등은 매달 같은 금액, 원금균등은 원금을 같게 나누고 이자가 점점 줄며, 만기일시는 만기일에 원금을 한 번에 갚습니다.</p>
+          </div>
+
+          <div class="card result-card" aria-live="polite">
+            <div class="result-head">
+              <span class="result-badge" data-i18n="resultBadge">계산 결과</span>
+              <h3 class="result-title" data-i18n="loanResultTitle">3가지 상환 방식 비교</h3>
+            </div>
+            <div class="result-total">
+              <span class="result-total-label" data-i18n="loanBestInterestLabel">가장 이자가 적은 방식의 총 이자액</span>
+              <strong class="result-total-value" id="loan-best-interest">—</strong>
+              <span class="result-status" id="loan-best-name"></span>
+            </div>
+            <div class="table-scroll">
+              <table class="data-table compare-table" id="loan-compare-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="loanColMethod">상환 방식</th>
+                    <th class="num" data-i18n="loanColFirst">첫 달 납입액</th>
+                    <th class="num" data-i18n="loanColAvg">월 평균 납입액</th>
+                    <th class="num" data-i18n="loanColInterest">총 이자액</th>
+                    <th class="num" data-i18n="loanColTotal">총 상환액</th>
+                  </tr>
+                </thead>
+                <tbody id="loan-compare-body"></tbody>
+              </table>
+            </div>
+            <details class="schedule-details" id="loan-schedule-details">
+              <summary data-i18n="loanScheduleSummary">회차별 상환 스케줄 보기</summary>
+              <div class="schedule-body">
+                <div class="schedule-opts" role="radiogroup" aria-label="스케줄 상환 방식">
+                  <label><input type="radio" name="loan-schedule-method" value="equal" checked><span data-i18n="loanMethodEqual">원리금균등</span></label>
+                  <label><input type="radio" name="loan-schedule-method" value="principal"><span data-i18n="loanMethodPrincipal">원금균등</span></label>
+                  <label><input type="radio" name="loan-schedule-method" value="bullet"><span data-i18n="loanMethodBullet">만기일시</span></label>
+                </div>
+                <div class="schedule-scroll">
+                  <table class="data-table" id="loan-schedule-table">
+                    <thead>
+                      <tr>
+                        <th data-i18n="loanSchNo">회차</th>
+                        <th class="num" data-i18n="loanSchPayment">납입액</th>
+                        <th class="num" data-i18n="loanSchPrincipal">원금</th>
+                        <th class="num" data-i18n="loanSchInterest">이자</th>
+                        <th class="num" data-i18n="loanSchBalance">잔여 원금</th>
+                      </tr>
+                    </thead>
+                    <tbody id="loan-schedule-body"></tbody>
+                  </table>
+                </div>
+                <p class="schedule-foot" id="loan-schedule-foot"></p>
+              </div>
+            </details>
+            <div class="result-actions">
+              <button type="button" class="btn btn-primary copy-btn" data-tab="loan" data-i18n="copyBtn">결과 복사</button>
+              <button type="button" class="btn print-btn" data-tab="loan" data-i18n="printBtn">인쇄하기</button>
+            </div>
+            <p class="result-note" data-i18n="loanNote">원 단위 미만은 반올림해 회차별 납입액을 계산했으며, 실제 금융기관의 이자 계산일수(365일·월 단위)와 중도상환수수료·인지세 등에 따라 달라질 수 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="facts-grid">
+          <div class="fact"><span class="fact-no">01</span><p data-i18n="loanFact1">원리금균등은 매월 같은 금액을 내므로 초기에는 이자 비중이 크고, 월 납입액이 일정해 가계 계획을 세우기 쉽습니다.</p></div>
+          <div class="fact"><span class="fact-no">02</span><p data-i18n="loanFact2">원금균등은 원금을 매달 똑같이 나눠 초기 납입액이 가장 크지만, 총 이자액은 원리금균등보다 적습니다.</p></div>
+          <div class="fact"><span class="fact-no">03</span><p data-i18n="loanFact3">만기일시상환은 만기까지 이자만 내다가 마지막에 원금을 한 번에 갚는 방식으로 총 이자 부담이 가장 큽니다.</p></div>
+          <div class="fact"><span class="fact-no">04</span><p data-i18n="loanFact4">거치기간이 있으면 그 기간에는 이자만 납부하고, 거치 종료 후 남은 기간에 원금을 나눠 갚습니다.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 04 SAVINGS ===================== -->
+    <section class="tab-panel" id="panel-savings" data-panel="savings" role="tabpanel" aria-labelledby="tab-btn-savings" hidden>
+      <div class="container">
+        <div class="panel-head">
+          <h2 class="panel-title" data-i18n="savingsTitle">적금 · 예금 · 복리 수익 계산기</h2>
+          <p class="panel-lead" data-i18n="savingsLead">매달 적립하는 적금과 목돈을 한 번에 넣는 예금의 단리·월복리 이자, 이자소득세, 만기 실수령액을 계산합니다.</p>
+        </div>
+        <div class="panel-grid">
+          <div class="card">
+            <h3 class="card-title"><span class="step-dot">1</span><span data-i18n="savingsInputTitle">저축 조건 입력</span></h3>
+            <form id="savings-form" autocomplete="off" novalidate>
+              <fieldset class="field">
+                <legend class="field-label" data-i18n="savingsModeLabel">저축 방식</legend>
+                <div class="seg">
+                  <label><input type="radio" name="savings-mode" value="monthly" checked><span data-i18n="savingsModeMonthly">적금 (매달 적립)</span></label>
+                  <label><input type="radio" name="savings-mode" value="lump"><span data-i18n="savingsModeLump">예금 (목돈 예치)</span></label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label class="field-label" for="savings-amount" id="savings-amount-label" data-i18n="savingsAmountMonthlyLabel">월 적립액 (원)</label>
+                <input type="number" id="savings-amount" inputmode="numeric" min="0" step="10000" value="300000">
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field-label" for="savings-rate" data-i18n="savingsRateLabel">연 이자율 (%)</label>
+                  <input type="number" id="savings-rate" inputmode="decimal" min="0" max="100" step="0.01" value="3.5">
+                </div>
+                <div class="field">
+                  <label class="field-label" for="savings-term" data-i18n="savingsTermLabel">기간 (개월)</label>
+                  <input type="number" id="savings-term" inputmode="numeric" min="1" max="600" step="1" value="12">
+                </div>
+              </div>
+              <fieldset class="field">
+                <legend class="field-label" data-i18n="savingsInterestLabel">이자 계산 방식</legend>
+                <div class="seg">
+                  <label><input type="radio" name="savings-interest" value="simple" checked><span data-i18n="savingsInterestSimple">단리</span></label>
+                  <label><input type="radio" name="savings-interest" value="compound"><span data-i18n="savingsInterestCompound">월복리</span></label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label class="field-label" for="savings-tax" data-i18n="savingsTaxLabel">과세 구분</label>
+                <select id="savings-tax">
+                  <option value="general" data-i18n="savingsTaxGeneral">일반과세 15.4% (이자소득세 14% + 지방소득세 1.4%)</option>
+                  <option value="preferential" data-i18n="savingsTaxPreferential">세금우대 9.5%</option>
+                  <option value="exempt" data-i18n="savingsTaxExempt">비과세 0% (세금우대저축·ISA 등)</option>
+                </select>
+              </div>
+            </form>
+            <p class="card-sub" data-i18n="savingsFormSub">적금 단리는 매월 첫날 적립하고 첫 회차가 가장 오래 이자를 받는 방식(월적립식)으로, 월복리는 매달 이자가 원금에 더해집니다.</p>
+          </div>
+
+          <div class="card result-card" aria-live="polite">
+            <div class="result-head">
+              <span class="result-badge" data-i18n="resultBadge">계산 결과</span>
+              <h3 class="result-title" data-i18n="savingsResultTitle">만기 실수령액</h3>
+            </div>
+            <div class="result-total">
+              <span class="result-total-label" data-i18n="savingsMaturityLabel">만기 때 받는 세후 금액 (원금 + 세후 이자)</span>
+              <strong class="result-total-value" id="savings-maturity">—</strong>
+              <span class="result-status" id="savings-status"></span>
+            </div>
+            <div class="metric-grid">
+              <div class="metric"><span class="metric-label" data-i18n="savingsPrincipalLabel">납입 원금 합계</span><span class="metric-value" id="savings-principal">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="savingsInterestGrossLabel">세전 이자</span><span class="metric-value" id="savings-interest-gross">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="savingsTaxLabelShort">이자소득세</span><span class="metric-value" id="savings-tax-amount">—</span><span class="metric-sub" id="savings-tax-sub"></span></div>
+              <div class="metric"><span class="metric-label" data-i18n="savingsInterestNetLabel">세후 이자</span><span class="metric-value" id="savings-interest-net">—</span><span class="metric-sub" id="savings-yield-sub"></span></div>
+            </div>
+            <div class="breakdown" id="savings-breakdown"></div>
+            <div class="result-actions">
+              <button type="button" class="btn btn-primary copy-btn" data-tab="savings" data-i18n="copyBtn">결과 복사</button>
+              <button type="button" class="btn print-btn" data-tab="savings" data-i18n="printBtn">인쇄하기</button>
+            </div>
+            <p class="result-note" data-i18n="savingsNote">단리·월복리와 세율은 입력값 기준의 단순 계산이며, 실제 금융기관의 이자 계산 방식(일수 계산, 우대금리, 중도해지 이율)과 세금(종합과세, ISA 과세이연 등)에 따라 달라질 수 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="facts-grid">
+          <div class="fact"><span class="fact-no">01</span><p data-i18n="savingsFact1">이자소득세는 이자소득세 14% + 지방소득세 1.4% = 15.4%가 일반과세입니다. (2025년부터 이자·배당소득 상위 구간은 종합과세될 수 있습니다.)</p></div>
+          <div class="fact"><span class="fact-no">02</span><p data-i18n="savingsFact2">월복리는 매달 발생한 이자가 원금에 더해져 다음 달 이자에도 이자가 붙는 방식입니다.</p></div>
+          <div class="fact"><span class="fact-no">03</span><p data-i18n="savingsFact3">적금 단리는 첫 회차 적립금이 가장 오래 이자를 받으므로 같은 금리라도 예치 방식에 따라 이자가 달라집니다.</p></div>
+          <div class="fact"><span class="fact-no">04</span><p data-i18n="savingsFact4">비과세 종합저축·ISA 등 비과세·세금우대 상품은 가입 조건과 한도가 정해져 있으니 가입 전에 확인하세요.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-no">FAQ</p>
+          <h2 class="section-title" id="faq-title" data-i18n="faqTitle">자주 묻는 질문</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary data-i18n="faq1Q">2026년 4대보험 근로자 부담률은 얼마인가요?</summary>
+            <p data-i18n="faq1A">국민연금 4.75%(기준소득월액 410,000~6,590,000원 범위), 건강보험 3.595%(총 7.19%의 절반), 장기요양보험은 건강보험료의 13.14%(0.9448% ÷ 7.19%), 고용보험 0.9%입니다. 2026년부터 국민연금은 2025년 4.5%에서 4.75%로, 건강보험은 7.09%에서 7.19%로 인상됐습니다.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq2Q">연봉 5,000만 원이면 월 실수령액은 얼마인가요?</summary>
+            <p data-i18n="faq2A">비과세 20만 원, 부양가족 1명(본인) 기준으로 계산하면 월 실수령액은 약 370만 원대입니다. 부양가족이 늘수록 소득세가 줄고, 식대 등 비과세액이 커질수록 4대보험료와 소득세가 함께 줄어듭니다. 위 계산기에 조건을 넣어 정확한 금액을 확인하세요.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq3Q">2026년 최저임금과 주휴수당은 어떻게 계산하나요?</summary>
+            <p data-i18n="faq3A">2026년 법정 최저시급은 10,320원이고 월 환산액은 2,156,880원(주 40시간·월 209시간 기준)입니다. 1주 소정근로시간이 15시간 이상이면 (주 소정근로시간 ÷ 40) × 8시간 × 시급(주 40시간 상한)으로 주휴수당이 발생합니다.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq4Q">대출 상환 방식 중 어떤 것이 이자가 가장 적나요?</summary>
+            <p data-i18n="faq4A">같은 금리·기간이라면 원금을 빨리 갚는 원금균등의 총 이자가 가장 적고, 만기일시상환이 가장 많습니다. 다만 원금균등은 첫 달 납입액이 커서 매달 부담 가능한 금액을 함께 비교해야 합니다. 위 비교 표에서 세 가지 방식을 나란히 확인하세요.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq5Q">입력한 급여·대출 정보는 어디로 전송되나요?</summary>
+            <p data-i18n="faq5A">모든 계산은 브라우저 안에서만 이루어지며 입력한 값은 서버로 전송·저장되지 않습니다. 익명 페이지 조회와 버튼 클릭 통계만 Google Analytics(G-DNGVSZ3SN9)로 수집됩니다.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq6Q">스마트폰 홈 화면에 설치해 오프라인으로 쓸 수 있나요?</summary>
+            <p data-i18n="faq6A">네. 브라우저의 “홈 화면에 추가” 또는 “앱 설치”를 선택하면 PWA로 설치됩니다. 페이지와 계산기가 기기에 캐시되어 인터넷이 없어도 동작합니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Affiliate gear -->
+    <section class="gear-section" id="gear">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-no" data-i18n="gearNo">GEAR</p>
+          <h2 class="section-title" data-i18n="gearTitle">재테크·사무 데스크에 도움이 되는 용품</h2>
+          <p class="section-sub" data-i18n="gearSub">숫자 키패드·계산기, 데스크 매트, 가계부 바인더, 랩탑 스탠드, USB-C 허브 — 급여·가계부·대출 관리에 쓸 만한 데스크 용품을 알리익스프레스에서 골랐습니다.</p>
+        </div>
+        <div class="gear-grid">
+          <a class="gear-card" id="gear-1" data-affiliate="numeric-keypad" href="https://s.click.aliexpress.com/e/_c39xEL2d" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear1Cat">숫자 키패드</p>
+            <p class="gear-name" data-i18n="gear1Name">JOMAA 블루투스·2.4G 무선 숫자 키패드 (디스플레이·계산기 기능)</p>
+            <p class="gear-desc" data-i18n="gear1Desc">숫자 입력과 간단한 계산이 함께 되는 34키 무선 숫자 키패드로, 급여·예산 정리에 편합니다.</p>
+            <p class="gear-cta" data-i18n="gearCta">알리익스프레스에서 보기 ↗</p>
+          </a>
+          <a class="gear-card" id="gear-2" data-affiliate="desk-mat" href="https://s.click.aliexpress.com/e/_c3zbB8cl" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear2Cat">데스크 매트</p>
+            <p class="gear-name" data-i18n="gear2Name">대형 방수 PU 가죽 책상 보호 데스크 매트</p>
+            <p class="gear-desc" data-i18n="gear2Desc">키보드·마우스 아래 깔아 책상을 보호하고 계산기·가계부를 펼쳐 놓기 좋은 방수 데스크 매트입니다.</p>
+            <p class="gear-cta" data-i18n="gearCta">알리익스프레스에서 보기 ↗</p>
+          </a>
+          <a class="gear-card" id="gear-3" data-affiliate="budget-binder" href="https://s.click.aliexpress.com/e/_c4bivyGl" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear3Cat">가계부 바인더</p>
+            <p class="gear-name" data-i18n="gear3Name">지퍼형 봉투·예산 시트·스티커가 포함된 가계부 바인더 세트</p>
+            <p class="gear-desc" data-i18n="gear3Desc">현금 봉투와 예산 시트, 스티커, 펜 홀더가 함께 들어 있는 저축·가계부 정리 바인더입니다.</p>
+            <p class="gear-cta" data-i18n="gearCta">알리익스프레스에서 보기 ↗</p>
+          </a>
+          <a class="gear-card" id="gear-4" data-affiliate="laptop-stand" href="https://s.click.aliexpress.com/e/_c4MokCYN" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear4Cat">랩탑 스탠드</p>
+            <p class="gear-name" data-i18n="gear4Name">알루미늄 접이식 높이 조절 노트북 스탠드</p>
+            <p class="gear-desc" data-i18n="gear4Desc">노트북을 눈높이에 맞춰 올려 주고 접어서 휴대할 수 있는 알루미늄 거치대입니다.</p>
+            <p class="gear-cta" data-i18n="gearCta">알리익스프레스에서 보기 ↗</p>
+          </a>
+          <a class="gear-card" id="gear-5" data-affiliate="usbc-hub" href="https://s.click.aliexpress.com/e/_c2v12etB" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear5Cat">USB-C 허브</p>
+            <p class="gear-name" data-i18n="gear5Name">Baseus 7-in-1 Gen 2 USB-C 허브 (4K 60Hz HDMI·PD 100W·SD/TF)</p>
+            <p class="gear-desc" data-i18n="gear5Desc">HDMI 4K 60Hz 출력, USB-A 3개, PD 100W 충전, SD/TF 카드 리더를 하나로 모은 멀티포트입니다.</p>
+            <p class="gear-cta" data-i18n="gearCta">알리익스프레스에서 보기 ↗</p>
+          </a>
+        </div>
+        <p class="disclosure" data-i18n="disclosure">Disclosure: As an AliExpress Affiliate, we earn from qualifying purchases at no extra cost to you.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <p class="footer-brand" data-i18n="brand">Pay &amp; Loan Lab</p>
+        <p class="footer-text"><span data-i18n="footerText1">Pay &amp; Loan Lab — Everyday Smart Living이 만든 무료 계산기</span></p>
+        <p class="footer-text footer-text-blog">
+          <a href="https://blog.naver.com/come0100" target="_blank" rel="noopener">네이버 블로그</a> ·
+          <a href="https://everydaysmartliving-tips.blogspot.com" target="_blank" rel="noopener">Everyday Smart Living Blog</a>
+        </p>
+      </div>
+      <div class="footer-links footer-downloads">
+        <p class="footer-links-title" data-i18n="footerShop">Digital downloads &amp; templates</p>
+        <p class="footer-note-inline" data-i18n="footerShopNote">Printable planners, 4K wallpapers and video loops made by the same studio.</p>
+        <ul>
+          <li><a href="https://comealive8.gumroad.com/l/2027-minimalist-planner" target="_blank" rel="noopener" data-gumroad="2027-minimalist-planner">2027 Minimalist Planner &amp; Calendar</a> <span class="price-tag">$5.99</span></li>
+          <li><a href="https://comealive8.gumroad.com/l/4k-aesthetic-wallpaper-pack" target="_blank" rel="noopener" data-gumroad="4k-aesthetic-wallpaper-pack">4K Aesthetic Wallpaper Pack (10)</a> <span class="price-tag">$4.99</span></li>
+          <li><a href="https://comealive8.gumroad.com/l/aesthetic-video-loops-pack" target="_blank" rel="noopener" data-gumroad="aesthetic-vertical-video-loops-pack">Vertical Video Loops Pack (9:16)</a> <span class="price-tag">$5.99</span></li>
+          <li><a href="https://comealive8.gumroad.com/l/race-pace-band-training-log" target="_blank" rel="noopener" data-gumroad="race-pace-band-training-log">Race Pace Band &amp; Training Log (PDF)</a> <span class="price-tag">$5.99</span></li>
+          <li><a class="store-link" href="https://comealive8.gumroad.com" target="_blank" rel="noopener" data-gumroad="store"><span data-i18n="browseStore">Browse the whole store</span> <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <p class="footer-links-title" data-i18n="footerAlso">Also from Everyday Smart Living</p>
+        <ul>
+          <li><a href="https://everydaysmartliving-tips.blogspot.com" target="_blank" rel="noopener">Everyday Smart Living Blog</a></li>
+          <li><a href="https://come0100-jpg.github.io/everyday-smart-tools/" target="_blank" rel="noopener">Everyday Smart Tools</a></li>
+          <li><a href="https://come0100-jpg.github.io/creator-text-tools/" target="_blank" rel="noopener">Creator Text Tools</a></li>
+          <li><a href="https://come0100-jpg.github.io/quick-file-converter/" target="_blank" rel="noopener">Quick File Converter</a></li>
+          <li><a href="https://come0100-jpg.github.io/marathon-pace-lab/" target="_blank" rel="noopener">Marathon Pace &amp; Ability Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/qr-share-kit/" target="_blank" rel="noopener">QR &amp; Share Kit</a></li>
+          <li><a href="https://come0100-jpg.github.io/global-size-unit-converter/" target="_blank" rel="noopener">Global Size &amp; Unit Converter</a></li>
+          <li><a href="https://come0100-jpg.github.io/runlog-shoe-mileage/" target="_blank" rel="noopener">RunLog: Shoe Mileage Tracker</a></li>
+          <li><a href="https://come0100-jpg.github.io/global-trip-cost-planner/" target="_blank" rel="noopener">Global Trip Cost &amp; Spot Planner</a></li>
+          <li><a href="https://come0100-jpg.github.io/kr-benefit-calculator/" target="_blank" rel="noopener">KR Benefit &amp; Allowance Lab</a></li>
+        </ul>
+      </div>
+      <p class="footer-note" data-i18n="footerNote">계산은 모두 브라우저 안에서 이루어지며 입력한 값은 어디에도 전송되지 않습니다. 상점 링크는 Gumroad, 제품 링크는 AliExpress로 연결되며 입력한 값은 그들과 공유되지 않습니다. 익명 페이지 조회·상호작용 통계만 Google Analytics(G-DNGVSZ3SN9)로 수집됩니다. 이 사이트는 금융기관·정부 기관이 아니며 모의 계산 참고용입니다.</p>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-copy">© <span id="year">2026</span> Everyday Smart Living</p>
+      <p class="footer-copy" data-i18n="footerTagline">내 월급과 이자, 한눈에 계산하세요.</p>
+    </div>
+  </footer>
+
+  <div id="print-summary" aria-hidden="true"></div>
+
+  <noscript>
+    <p style="text-align:center;padding:1rem;">Pay &amp; Loan Lab은 브라우저에서 계산하기 위해 JavaScript가 필요합니다. 입력한 값은 어디에도 전송되지 않습니다.</p>
+  </noscript>
+
+  <script src="app.js?v=20261219a" defer></script>
+</body>
+</html>
